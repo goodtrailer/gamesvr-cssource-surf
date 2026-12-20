@@ -9,23 +9,23 @@ RUN apt-get update \
 
 RUN mkdir -p /app/cstrike
 
-# Metamod:Source (build 1226)
-ADD https://github.com/alliedmodders/metamod-source/releases/download/1.12.0.1226/mmsource-1.12.0-git1226-linux.tar.gz /metamod.tar.gz
+# Metamod:Source (build 1231)
+ADD https://github.com/alliedmodders/metamod-source/releases/download/1.12.0.1231/mmsource-1.12.0-git1231-linux.tar.gz /metamod.tar.gz
 RUN bsdtar -xvf /metamod.tar.gz -C /app/cstrike
 
-# SourceMod (build 7253)
-ADD https://github.com/alliedmodders/sourcemod/releases/download/1.12.0.7253/sourcemod-1.12.0-git7253-linux.tar.gz /sourcemod.tar.gz
+# SourceMod (build 7267)
+ADD https://github.com/alliedmodders/sourcemod/releases/download/1.12.0.7267/sourcemod-1.12.0-git7267-linux.tar.gz /sourcemod.tar.gz
 RUN bsdtar -xvf /sourcemod.tar.gz -C /app/cstrike
 
-# sm-ripext (v1.3.1)
-ADD https://github.com/ErikMinekus/sm-ripext/releases/download/1.3.1/sm-ripext-1.3.1-linux.zip /sm-ripext.zip
+# sm-ripext (v1.3.2)
+ADD https://github.com/ErikMinekus/sm-ripext/releases/download/1.3.2/sm-ripext-1.3.2-linux.zip /sm-ripext.zip
 RUN bsdtar -xvf /sm-ripext.zip -C /app/cstrike
 
-# shavit-bhoptimer (v3.5.1.2 - goodtrailer fork)
-ADD https://github.com/goodtrailer/bhoptimer/releases/download/v3.5.1.2/bhoptimer.zip /shavit-bhoptimer.zip
+# shavit-bhoptimer (v4.0.3a.0 - goodtrailer fork)
+ADD https://github.com/goodtrailer/bhoptimer/releases/download/v4.0.3a.0/bhoptimer-v4.0.3a.0.zip /shavit-bhoptimer.zip
 RUN bsdtar -xvf /shavit-bhoptimer.zip -C /app/cstrike
 
-# shavit-myreplay (v1.0.4 - goodtrailer fork)
+# shavit-myreplay (v1.0.4.2 - goodtrailer fork)
 ADD https://github.com/goodtrailer/shavit-myreplay/releases/download/1.0.4.2/shavit-myreplay.zip /shavit-myreplay.zip
 RUN bsdtar -xvf /shavit-myreplay.zip -C /app/cstrike
 
@@ -37,12 +37,12 @@ RUN bsdtar -xvf /shavit-myroute.zip -C /app/cstrike/addons/sourcemod
 ADD https://github.com/goodtrailer/shavit-discord/releases/download/v1.4-hotfix1/shavit-discord.zip /shavit-discord.zip
 RUN bsdtar -xvf /shavit-discord.zip -C /app/cstrike
 
-# MomSurfFix2 (v1.1.5)
-ADD https://github.com/GAMMACASE/MomSurfFix/releases/download/1.1.5/MomSurfFix2v1.1.5.zip /momsurffix2.zip
+# MomSurfFix2 (v1.1.6)
+ADD https://github.com/GAMMACASE/MomSurfFix/releases/download/1.1.6/MomSurfFix2v1.1.6.zip /momsurffix2.zip
 RUN bsdtar -xvf /momsurffix2.zip -C /app/cstrike
 
-# RNGFix (v1.1.3)
-ADD https://github.com/jason-e/rngfix/releases/download/v1.1.3/rngfix_1.1.3.zip /rngfix.zip
+# RNGFix (v1.1.4)
+ADD https://github.com/jason-e/rngfix/releases/download/v1.1.4/rngfix_1.1.4.zip /rngfix.zip
 RUN bsdtar -xvf /rngfix.zip --strip-components=1 -C /app/cstrike/addons/sourcemod
 
 # HeadBugFix (v1.0.0)
