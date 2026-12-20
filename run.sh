@@ -2,7 +2,7 @@
 
 shopt -s globstar
 
-image="ghcr.io/goodtrailer/gamesvr-cssource-surf:2026.1220.0"
+image="ghcr.io/goodtrailer/gamesvr-cssource-surf:2026.1220.1"
 
 sudo docker pull "${image}"
 
